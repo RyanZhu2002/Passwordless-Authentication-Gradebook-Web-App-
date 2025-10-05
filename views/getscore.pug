@@ -1,0 +1,23 @@
+doctype html
+html
+  head
+    title Course Information
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    h1 Course Information
+    p= coursecode + "-Gradebook"
+    // Add more HTML elements as needed
+    table
+      caption Assessment scores:
+      thead
+        tr 
+          th Item 
+          th Score 
+      tbody 
+        each record in data
+          tr 
+            td= record.assign
+            td= record.score
+        tr 
+          td 
+          td= "Total: " + total

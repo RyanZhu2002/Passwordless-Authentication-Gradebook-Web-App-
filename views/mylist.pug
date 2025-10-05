@@ -1,0 +1,13 @@
+doctype html
+html(lang="en")
+  head
+    title Course Information
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    h1 Course Information
+    p Retrieve continuous assessment scores for:
+    ul 
+      each record in data
+        li 
+          a(href=`/courseinfo/getscore?course=${record}`) #{record}
+          br
